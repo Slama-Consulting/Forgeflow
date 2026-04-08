@@ -32,6 +32,7 @@ export type SkillName =
   | 'sentinel'
   | 'frugal'
   | 'palette'
+  | 'kinetic'
   | 'stratege'
   | 'scribe';
 
@@ -55,6 +56,7 @@ export type SkillCategory =
   | 'dependencies'
   | 'cost'
   | 'art-direction'
+  | 'animation'
   | 'planning'
   | 'git';
 

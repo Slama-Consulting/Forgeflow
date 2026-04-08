@@ -24,15 +24,20 @@
   },
   "keywords": [
     "ai",
-    "workflow",
-    "claude",
-    "copilot",
-    "cursor",
-    "gemini",
-    "development",
-    "cli",
+    "ai-workflow",
+    "ai-coding-assistant",
+    "claude-code",
+    "claude-md",
+    "copilot-instructions",
+    "cursor-rules",
+    "gemini-cli",
+    "workflow-engine",
+    "development-workflow",
     "quality-gates",
-    "skills"
+    "code-generation",
+    "cli",
+    "developer-tools",
+    "productivity"
   ],
   "author": {
     "name": "SLAMA Consulting",

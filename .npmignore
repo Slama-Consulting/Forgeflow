@@ -1,0 +1,8 @@
+src/
+tests/
+bin/
+tsconfig.json
+.gitignore
+*.ts
+!dist/**/*.js
+!dist/**/*.d.ts

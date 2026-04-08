@@ -144,6 +144,21 @@ The interactive installer will:
 npx forgeflow install --yes --directory /path/to/project
 ```
 
+### Uninstall
+
+Not satisfied? One command to revert everything:
+
+```bash
+npx forgeflow uninstall
+```
+
+This will:
+1. Remove all Forgeflow-generated files (CLAUDE.md, .cursor/rules/forgeflow-*.mdc, copilot-instructions.md, GEMINI.md, skill files)
+2. Restore your original files from the automatic backup created during installation
+3. Delete `.forgeflow.json`
+
+Your project goes back to exactly how it was before Forgeflow was installed.
+
 ---
 
 ## Usage

@@ -20,6 +20,7 @@ import { ClaudeAdapter } from '../adapters/claude-adapter.js';
 import { CopilotAdapter } from '../adapters/copilot-adapter.js';
 import { CursorAdapter } from '../adapters/cursor-adapter.js';
 import { GeminiAdapter } from '../adapters/gemini-adapter.js';
+import { backupExistingFiles } from './uninstall.js';
 import type { ContentBlock, ForgeflowConfig, PlatformAdapter, PlatformType } from '../types/index.js';
 
 export interface InstallOptions {
@@ -109,6 +110,19 @@ export async function runInstall(options: InstallOptions): Promise<void> {
   const routingBlocks = new RoutingGenerator().generate(config);
   log.stepDone(85, 'Installing skill routing');
 
+  // ── Step 4b: Backup existing files before overwrite ─────────────────
+
+  const filesToBackup = [
+    'CLAUDE.md', 'GEMINI.md',
+    '.github/copilot-instructions.md',
+    '.cursorrules',
+  ];
+  const backedUp = await backupExistingFiles(dir, filesToBackup);
+  if (backedUp > 0) {
+    log.info(`Backed up ${backedUp} existing files to .forgeflow-backup/`);
+    log.info('Run "forgeflow uninstall" anytime to restore them.');
+  }
+
   // ── Step 5: Combine all blocks ─────────────────────────────────────────
 
   const allBlocks: ContentBlock[] = [
@@ -157,6 +171,7 @@ export async function runInstall(options: InstallOptions): Promise<void> {
   console.log('');
   log.info(`Mode: ${config.mode} | ${config.platforms.length} platforms | ${config.skills.enabled.length} skills`);
   log.info('Switch modes: forgeflow light | standard | full');
+  log.info('Not satisfied? Run: npx forgeflow uninstall');
 }
 
 /**

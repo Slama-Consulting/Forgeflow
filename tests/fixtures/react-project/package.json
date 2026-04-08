@@ -1,0 +1,7 @@
+{
+  "name": "test-react-app",
+  "dependencies": {
+    "react": "^19.0.0",
+    "next": "^15.0.0"
+  }
+}

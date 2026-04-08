@@ -117,7 +117,8 @@ export interface RoutingEntry {
 
 export const SKILL_ROUTING: RoutingEntry[] = [
   { context: 'Bug / crash / error', primary: 'sherlock', secondary: 'turbo (if perf-related), atlas (if framework-related)' },
-  { context: 'New feature / idea', primary: 'brainstorming then atlas', secondary: 'leonard + kinetic (if UI impact), archimede (if arch impact)' },
+  { context: 'New app / site / feature creation', primary: 'leonard + palette + kinetic', secondary: 'then brainstorming + atlas for implementation. Leonard defines UX/UI, Palette sets visual direction, Kinetic plans animations — BEFORE any code is written.' },
+  { context: 'New feature / idea (no UI)', primary: 'brainstorming then atlas', secondary: 'archimede (if arch impact)' },
   { context: 'Architecture / refactoring', primary: 'archimede', secondary: 'turbo (if perf refactor), atlas (for framework patterns)' },
   { context: 'Performance / memory', primary: 'turbo', secondary: 'sherlock (if diagnosis needed)' },
   { context: 'Design / UX / UI', primary: 'leonard', secondary: 'kinetic (always — handles animations), palette (if visual choices), magnet (if engagement impact)' },

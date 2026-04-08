@@ -1,0 +1,1 @@
+- **Copyright** header mandatory on all source files ({{companyName}}, current year).

@@ -35,7 +35,8 @@ program
   .description('Update Forgeflow to the latest templates')
   .action(async () => {
     log.banner();
-    log.info('Update command — coming soon');
+    const { runUpdate } = await import('../src/cli/update.js');
+    await runUpdate();
   });
 
 program

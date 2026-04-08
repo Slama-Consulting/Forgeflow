@@ -1,6 +1,6 @@
 {
   "name": "forgeflow",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "AI-assisted development workflow engine. Tri-track system with quality gates, retrospectives, and specialized skills across Claude Code, GitHub Copilot, Cursor, and Gemini CLI.",
   "type": "module",
   "main": "dist/index.js",
